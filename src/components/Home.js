@@ -1,7 +1,22 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+
 const Home = () => (
-    <div className="p-6 text-center">
-      <h1 className="text-3xl font-bold">Welcome to Sweet Delights Bakery</h1>
-      <p className="mt-2 text-gray-600">Freshly baked with love in Bangalore</p>
-      <Button className="mt-4"><Link to="/menu">View Menu</Link></Button>
+  <section className="hero container">
+    <div className="hero-left card">
+      <h1 className="contact-title">Deliciously crafted treats</h1>
+      <p className="lead">Experience the best of pastry perfection</p>
+      <div style={{marginTop:16}}>
+        <Link to="/menu" className="btn">Menu</Link>
+      </div>
     </div>
-  );
+    <div className="hero-right">
+      <div className="card">
+        <h3>Our Promise</h3>
+        <p className="text-muted">Fresh ingredients, artisan techniques, and a passion for pastries.</p>
+      </div>
+    </div>
+  </section>
+);
+
+export default Home;
